@@ -1,0 +1,14 @@
+{
+  "name": "studio-previewer",
+  "displayName": "极速预览台",
+  "version": "2.6.0",
+  "description": "ChatGPT 极简圆润黑白灰风格 Antigravity 文件查找与预览插件（v2.6.0 新增双通道软件级自动更新）：视频真实首帧缩略图、顶部面包屑左列零遮挡透视、悬停行一键拷贝/复制路径、停 › 自动展开子层、目录/最新排序/实时筛选/⌘K 快搜、↑/↓ 秒切、平滑阻尼缩放拖拽、HTML/Markdown/PDF 直渲染看成品、F2 重命名与 ⌘⌫ 安全移入废纸篓。",
+  "author": "黄熙元",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "在右边打开极速预览台浏览当前目录，支持放大看和一键拷贝文件",
+    "在极速预览台直接渲染打开本地 HTML 网页成品，不用看源码",
+    "打开极速预览台看最近刚生成的图片、网页和视频文件"
+  ],
+  "repository": "https://github.com/juzi1234566/studio-previewer"
+}

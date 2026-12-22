@@ -1,0 +1,11 @@
+{
+  "auto-update": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./scripts/auto_update.mjs --hook",
+        "timeout": 5
+      }
+    ]
+  }
+}
